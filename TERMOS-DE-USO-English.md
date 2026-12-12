@@ -1,4 +1,8 @@
-# PLATINEXOS 1.0.0 Terms of Use
+# PLATINEXOS Terms of Use
+
+Application version: 1.1.0 · Terms of Use version: 1.1.0 · Effective date: December 5, 2026 · PLATINEXOS database schema version: 11.
+
+*(The application version, these Terms of Use version, the Privacy Policy version, and the database schema version are separate identifiers.)*
 
 ## 1. About the application
 
@@ -32,6 +36,8 @@ To set up Steam synchronization, enter your SteamID64 or Steam profile URL, alon
 
 Synchronization depends on an internet connection, the availability of Steam services, and the information Steam makes available for the selected profile.
 
+The application provides five library synchronization modes per account (**Full library**, **Selected**, **Pending and outdated**, **Favorites only**, and **Recent games**), as well as the additional single-game synchronization feature (**Sync this game**). An interrupted, paused, or canceled collective plan can be resumed with the same account and mode if work remains and the plan is eligible. The window is up to **7 days** from the plan's recorded start, subject to any indicated cooldown. Resuming is also subject to service availability, temporary limits, and other conditions imposed by the Steam Web API.
+
 Specifying a Steam profile does not establish ownership or grant access to private or restricted information.
 
 Use of the integration is subject to the [Steam Web API Terms of Use](https://steamcommunity.com/dev/apiterms).
@@ -64,7 +70,7 @@ PLATINEXOS synchronizes the active Steam account at startup only if you enable *
 
 You can clear this option in Settings and continue to sync manually while keeping the saved key. See the [Privacy Policy](POLITICA-DE-PRIVACIDADE-English.md).
 
-Accepting these Terms of Use does not replace the separate choices about saving your key and configuring Steam integration.
+Accepting these Terms of Use does not replace the separate choices about saving your key and configuring Steam integration, nor does it constitute separate consent for personal data processing where required by law.
 
 ## 3. Availability, warranties, and liability for Steam integration
 
@@ -104,9 +110,11 @@ PLATINEXOS uses information you provide and data made available by Steam to run 
 
 Some data is stored locally in the Windows profile used to run the application. The Steam Web API key can be saved in Windows Credential Manager if you choose to do so.
 
+Before migrating an earlier database to schema v11, the application displays a notice. After you confirm, it creates and verifies a local backup in the earlier format, in the database folder. Migration stops if the backup cannot be verified. Databases migrated to schema v11 are incompatible with public version 1.0.0 of PLATINEXOS. Public version 1.0.0 accepts a v9 or earlier database. To return, close the application, preserve your current data, and restore a compatible copy. A v10 backup restores v10. The restored database returns to the state saved in the backup and does not include later changes.
+
 Synchronization communicates with external Steam services, which are subject to Valve Corporation’s terms and practices.
 
-See the [Privacy Policy](POLITICA-DE-PRIVACIDADE-English.md) for details on storage, synchronization, deleting local files, and removing credentials.
+See the [Privacy Policy](POLITICA-DE-PRIVACIDADE-English.md) for details on storage, local backups, retention, data subject rights, synchronization, deleting local files, and removing credentials.
 
 For privacy requests, contact **platinexos@gmail.com**.
 
@@ -116,19 +124,19 @@ For technical questions, problem reports and suggestions, use [PLATINEXOS GitHub
 
 Information posted there is public.
 
-Before sending screenshots, reports, or other files, remove access keys, personal information, credentials, and any other sensitive data.
+When you choose **Copy full report**, the text goes to the clipboard and is not sent automatically. It may include game titles, AppIDs, and timestamps. Before sharing reports, screenshots, or other files, review the contents and remove keys, credentials, personal information, and other sensitive data. The technical summary omits the Steam Web API key, other credentials, authenticated URLs, SteamID64, and local paths. The full report includes that summary and does not include those details as separate fields. It filters recognizable patterns in titles from Steam, which may still contain identifying information. Review it before sharing.
 
-Do not attach local databases, preference files, or documents containing private information.
+Do not attach local databases, database backups, preference files, or documents containing private information.
 
 For privacy matters or messages that should remain private, email **platinexos@gmail.com**.
 
 ## 7. Acceptance of the Terms of Use
 
-By selecting **Accept and continue**, you agree to these Terms of Use and to the applicable Microsoft terms for the components identified in section 4. The full terms are available before you accept. This action does not authorize Steam synchronization at startup.
+By selecting **Accept and continue**, you agree to these Terms of Use and to the applicable Microsoft terms for the components identified in section 4. The full terms are available before you accept. This action does not authorize Steam synchronization at startup and does not constitute separate consent for personal data processing.
 
 If you do not agree, you can select **Decline and exit** to stop the application from starting.
 
-PLATINEXOS records the accepted terms version and the date and time of acceptance locally, so it does not ask again while the current terms stay the same.
+PLATINEXOS records the version of these Terms of Use, the document identifier, and the date and time of acceptance locally, so it does not ask again while the current documents stay the same.
 
 You may be asked to accept again when the terms are updated.
 

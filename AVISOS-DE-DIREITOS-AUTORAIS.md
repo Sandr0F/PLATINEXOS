@@ -1,4 +1,4 @@
-# Avisos de Direitos Autorais do PLATINEXOS 1.0.0
+# Avisos de Direitos Autorais do PLATINEXOS 1.1.0
 
 ## Identificação do aplicativo e de marcas
 

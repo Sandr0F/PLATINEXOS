@@ -1,4 +1,4 @@
-# PLATINEXOS 1.0.0 — Licenças e avisos de terceiros
+# PLATINEXOS 1.1.0 — Licenças e avisos de terceiros
 
 Os documentos abaixo se referem aos componentes de terceiros incluídos no ZIP portátil para Windows 11 x64. Cada texto mantém os direitos autorais e atribuições do fornecedor.
 

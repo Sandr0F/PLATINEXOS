@@ -1,4 +1,8 @@
-# Termos de Uso do PLATINEXOS 1.0.0
+# Termos de Uso do PLATINEXOS
+
+Versão do aplicativo: 1.1.0 · Versão destes Termos de Uso: 1.1.0 · Data de vigência: 5 de dezembro de 2026 · Versão do esquema do banco de dados do PLATINEXOS: 11.
+
+*(A versão do aplicativo, a versão destes Termos de Uso, a versão da Política de Privacidade e a versão do esquema do banco de dados são identificadores distintos.)*
 
 ## 1. Sobre o aplicativo
 
@@ -32,6 +36,8 @@ Para configurar a sincronização com a Steam, o usuário deverá informar seu S
 
 A sincronização depende de conexão à internet, da disponibilidade dos serviços da Steam e das informações disponibilizadas pela plataforma para o perfil consultado.
 
+O aplicativo disponibiliza cinco modos de sincronização da biblioteca por conta (**Toda a biblioteca**, **Selecionados**, **Pendentes e desatualizados**, **Somente favoritos** e **Jogos recentes**), além da funcionalidade adicional de sincronização individual de um jogo (**Sincronizar este jogo**). Um plano coletivo interrompido, pausado ou cancelado pode ser retomado na mesma conta e modo quando houver trabalho pendente e o plano ainda for elegível. O prazo é de até **7 dias** contados do início registrado do plano, sujeito ao período de espera indicado. A retomada também está sujeita à disponibilidade dos serviços, aos limites temporários e às demais condições aplicadas pela Steam Web API.
+
 A indicação de um perfil Steam não comprova sua titularidade nem concede acesso a informações privadas ou restritas.
 
 O uso da integração está sujeito aos [Termos da Steam Web API](https://steamcommunity.com/dev/apiterms).
@@ -64,7 +70,7 @@ O PLATINEXOS sincroniza a conta Steam ativa na abertura somente se você ativar 
 
 Você pode desmarcar essa opção em Configurações sem apagar a chave e continuar usando a sincronização manual. Consulte a [Política de Privacidade](POLITICA-DE-PRIVACIDADE.md).
 
-A aceitação destes Termos de Uso não substitui as escolhas específicas relacionadas ao armazenamento da chave e à configuração da integração Steam.
+A aceitação destes Termos de Uso não substitui as escolhas específicas relacionadas ao armazenamento da chave e à configuração da integração Steam, nem constitui consentimento separado para tratamento de dados pessoais quando exigido por lei.
 
 ## 3. Disponibilidade, garantias e responsabilidade na integração com a Steam
 
@@ -104,9 +110,11 @@ O PLATINEXOS utiliza informações fornecidas pelo usuário e dados disponibiliz
 
 Determinados dados são armazenados localmente no perfil Windows utilizado para executar o aplicativo. A chave da Steam Web API poderá ser armazenada no Gerenciador de Credenciais do Windows, conforme a escolha do usuário.
 
+Antes de migrar um banco anterior para o esquema v11, o aplicativo exibe um aviso. Ao confirmar, ele cria e verifica um backup local no formato anterior, na mesma pasta do banco. Se o backup não for verificado, a migração não prossegue. Bancos migrados para o esquema v11 não são compatíveis com a versão pública 1.0.0 do PLATINEXOS. A versão pública 1.0.0 aceita banco v9 ou anterior. Para retornar, feche o aplicativo, preserve os dados atuais e restaure uma cópia compatível. Um backup de v10 restaura v10. O banco restaurado recupera o estado da cópia, sem as mudanças posteriores.
+
 A utilização de recursos de sincronização envolve comunicação com serviços externos da Steam, sujeitos às condições e práticas da Valve Corporation.
 
-As informações sobre armazenamento, sincronização, exclusão de arquivos locais e remoção de credenciais estão detalhadas na [Política de Privacidade](POLITICA-DE-PRIVACIDADE.md).
+As informações sobre armazenamento, backups locais, retenção, direitos dos titulares, sincronização, exclusão de arquivos locais e remoção de credenciais estão detalhadas na [Política de Privacidade](POLITICA-DE-PRIVACIDADE.md).
 
 Para solicitações relacionadas à privacidade, utilize o endereço **platinexos@gmail.com**.
 
@@ -116,19 +124,19 @@ Para dúvidas técnicas, relatos de problemas e sugestões, utilize o [GitHub Is
 
 As informações publicadas nesse canal são públicas.
 
-Antes de enviar capturas de tela, relatórios ou outros arquivos, o usuário deve remover chaves de acesso, informações pessoais, credenciais e quaisquer outros dados sensíveis.
+Ao usar **Copiar relatório completo**, o texto é copiado para a área de transferência por sua iniciativa, sem envio automático. Pode incluir títulos de jogos, AppIDs e horários. Antes de compartilhar relatórios, capturas ou outros arquivos, revise o conteúdo e retire chaves, credenciais, informações pessoais e demais dados sensíveis. O resumo técnico omite a chave Steam Web API, outras credenciais, URLs autenticadas, SteamID64 e caminhos locais. O relatório completo incorpora esse resumo e não insere esses dados como campos próprios. Filtra padrões reconhecíveis nos títulos recebidos da Steam, que ainda podem conter dados identificáveis. Revise antes de compartilhar.
 
-Não devem ser anexados bancos de dados locais, arquivos de preferências ou documentos que contenham informações privadas.
+Não devem ser anexados bancos de dados locais, cópias de segurança do banco, arquivos de preferências ou documentos que contenham informações privadas.
 
 Para assuntos relacionados à privacidade ou comunicações que não devam ser públicas, utilize o e-mail **platinexos@gmail.com**.
 
 ## 7. Aceitação dos Termos de Uso
 
-Ao selecionar **Aceitar e continuar**, você concorda com estes Termos de Uso e com as condições Microsoft aplicáveis aos componentes identificados na seção 4, disponíveis integralmente para consulta antes da aceitação. Essa ação não autoriza a sincronização Steam na abertura.
+Ao selecionar **Aceitar e continuar**, você concorda com estes Termos de Uso e com as condições Microsoft aplicáveis aos componentes identificados na seção 4, disponíveis integralmente para consulta antes da aceitação. Essa ação não autoriza a sincronização Steam na abertura e não equivale a consentimento separado para tratamento de dados pessoais.
 
 Caso não concorde, poderá selecionar **Recusar e sair**, encerrando a inicialização do aplicativo.
 
-O PLATINEXOS registra localmente a versão dos termos aceitos e a data e hora da aceitação, para evitar solicitações repetidas enquanto a versão vigente permanecer inalterada.
+O PLATINEXOS registra localmente a versão destes Termos de Uso, o identificador do documento e a data e hora da aceitação, para evitar solicitações repetidas enquanto os documentos vigentes permanecerem inalterados.
 
 Uma nova aceitação poderá ser solicitada quando os termos forem atualizados.
 
