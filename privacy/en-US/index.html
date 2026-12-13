@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PLATINEXOS Privacy Policy</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <p class="brand-title">PLATINEXOS</p>
+      <nav class="lang-nav" aria-label="Languages">
+        <a href="../pt-BR/">Português (Brasil)</a>
+        <a href="../en-US/" aria-current="page">English (US)</a>
+        <a href="../es-419/">Español (Latinoamérica)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article>
+      <h1>PLATINEXOS Privacy Policy</h1>
+      <p class="updated">Last updated — December 13, 2026.</p>
+
+      <h2>Who is responsible and how the app uses data</h2>
+      <p>PLATINEXOS is developed by Sandr0F, under the legal responsibility of Sandro Aparecido Lopes Ferreira. It is a free, independent app with no affiliation, sponsorship, or endorsement from Valve Corporation. It uses Steam information to show your library, achievements, and progress. It also lets you organize favorites, personal goals, and manual confirmations. These local records do not change achievements or saved games on Steam.</p>
+      <p>This policy describes the Microsoft Store edition and explains how the Portable edition works separately. For privacy matters, email <a href="mailto:platinexos@gmail.com">platinexos@gmail.com</a>.</p>
+
+      <h2>Data used and communications with Steam</h2>
+      <p>You can enter your SteamID64 or profile URL. When you sync, the app uses the Steam Web API key you entered or chose to save. Depending on the data Steam makes available and the operation selected — among the five library sync modes (<strong>Full library</strong>, <strong>Selected games</strong>, <strong>Pending and outdated</strong>, <strong>Favorites only</strong>, and <strong>Recent games</strong>) or single-game sync (<strong>Sync this game</strong>) — PLATINEXOS may retrieve your profile ID and name, your library, game identifiers and metadata, achievement names, descriptions and images, progress, and unlock dates. In <strong>Recent games</strong> mode, the app uses the last-played timestamp returned by <code>GetOwnedGames</code> (a 45-day window defined as a product criterion) and falls back to <code>IPlayerService/GetRecentlyPlayedGames</code> (14-day window) only when those timestamps are unavailable, without storing behavioral playtime history beyond the AppIDs selected in the plan and technical logs of that sync. The app may store locally, per Steam account, sync preferences, selected games, sync plans, interruption and resume state (for up to 7 days), HTTP 429 cooldown windows, cached achievement catalogs (per account, game, and language), cached special category classifications, local JSON sync diagnostics (<code>sync-diagnostics\&lt;SteamId&gt;.json</code>), sync dates and results, cached images, and records you create.</p>
+      <p>PLATINEXOS runs locally on your computer and does not use any intermediate server operated by the developer. Operations that require the key send it directly over HTTPS to the Steam Web API along with the identifiers and parameters needed for the request. The Steam store and image servers may receive requests for metadata, game covers, and icons. After you accept the Terms of Use, the by Sandr0F signature may request the <a href="https://steamcommunity.com/id/Sandr0F/" rel="noopener noreferrer">developer's public profile</a> and retrieve its avatar without using your key. These services may receive connection information such as your IP address. Links opened in your browser — including <strong>View on Steam</strong>, community guides, and other external links — do not send your API key and are subject to each site's rules. <a href="https://store.steampowered.com/privacy_agreement/" rel="noopener noreferrer">Valve Privacy Policy</a></p>
+      <p>Optional detection of installed games reads local Steam client files and manifests. PLATINEXOS does not change those files, the games, or their saved games.</p>
+
+      <h2>Steam Web API key and sync controls</h2>
+      <p>The app does not ask for your Steam password or Steam Guard codes. The key you enter stays in memory during the session. If you choose to save it, the app can store it in Windows Credential Manager after authentication is confirmed. The entry belongs to your Windows user on this computer. Each edition uses its own entry outside the app's data folder. PLATINEXOS does not write the key to the SQLite database, caches, or preferences.</p>
+      <p>In Settings, <strong>Clear session key</strong> clears the temporary copy. If a saved key exists, the app can use it again. To delete this edition's persistent entry and clear the session copy, choose <strong>Remove saved key</strong> and confirm deletion. Removing the key from the app does not revoke it with Valve. To revoke it on Steam, use the <a href="https://steamcommunity.com/dev/apikey" rel="noopener noreferrer">official Steam Web API key page</a>.</p>
+      <p>Saving the key and allowing startup sync are separate choices. Startup sync runs once when the active Steam account has permission and a saved key is available. To stop future startup sync, select the account in Settings and turn off <strong>Sync this Steam account when PLATINEXOS opens</strong>. Previously synced data stays on the device. You can still sync manually with a valid key.</p>
+
+      <h2>Where data is stored and acceptance history</h2>
+      <p><strong>Microsoft Store.</strong> The SQLite database, preferences, caches, per-account sync permissions (<code>StartupSynchronization</code>), current acceptance record (<code>terms-acceptance.json</code>), and local acceptance history (<code>terms-acceptance-history.json</code>) are stored in <code>%LOCALAPPDATA%\Packages\Sandr0F.PLATINEXOS_rnpsqn4qa7b78\LocalState</code>.</p>
+      <p><strong>Portable.</strong> The SQLite database, preferences, caches, and sync permissions are stored in <code>%LOCALAPPDATA%\SteamAchievementTracker</code>. Its acceptance record is stored in <code>%LOCALAPPDATA%\PLATINEXOS\terms-acceptance.json</code>, without automatic local acceptance history.</p>
+      <p>The current acceptance record and the Store edition's local history contain only the Terms of Use version, the document identifier (<code>DocumentId</code>), and the acceptance date and time in UTC. These files never store SteamID64, Steam Web API keys, passwords, IP addresses, or additional device identifiers, and are never transmitted to the developer or external servers. In the Store edition, when you explicitly confirm a new acceptance after a document revision, the previous valid record is preserved in <code>terms-acceptance-history.json</code>, with proportional retention limited to recent distinct entries for as long as local data exists. You may delete <code>terms-acceptance-history.json</code> separately inside <code>LocalState</code> without removing the current acceptance (<code>terms-acceptance.json</code>); deleting history neither creates nor bypasses the current acceptance requirement. These local records exist solely for on-device app operation and do not constitute independent or tamper-proof legal proof of consent.</p>
+      <p>Each edition uses its own data, keys, and acceptance records. The app does not automatically import data, keys, or acceptance records between editions. Different Windows accounts have separate profiles. People with file access to the same profile can read the SQLite database and caches, which the app does not encrypt.</p>
+      <p>PLATINEXOS stores these files locally on the device where you use the app. International distribution covers eligible Microsoft Store markets actually selected for distribution, subject to applicable legal and contractual restrictions; local storage occurs in the country where your device is located (final market list bound to release). The developer does not receive copies of these files and does not operate a server to store them. Valve handles requests under its own policy. Copies made by Windows, by you, or by backup services are subject to those services' terms.</p>
+
+      <h2>Retention, updates, removal, and reinstallation</h2>
+      <p>Previously retrieved data remains available locally. The app does not delete it on a schedule. Before migrating an earlier database to SQLite schema v11, the app displays a notice and, upon confirmation, creates and verifies a local backup in the previous format inside the data folder; if verification fails, migration does not proceed. Close the app before copying your data to a safe location. A copy of the data folder does not include the key in Credential Manager.</p>
+      <p><strong>Microsoft Store.</strong> Install and update through Microsoft Store. An update normally preserves local data. A revision of the documents may require you to accept the terms again while preserving the previous record in local history. To remove the app, use Windows app settings. Before uninstalling, remove the saved key in PLATINEXOS if you want it deleted. Windows normally deletes <code>LocalState</code> during uninstall (including the database, caches, current acceptance, and local history). A reinstall may start without your previous data, permissions, and acceptance records. The key may remain in Credential Manager and must be removed separately if you want to delete it.</p>
+      <p><strong>Portable.</strong> A manual update check can send connection information to the public GitHub API without sending the Steam Web API key. The Portable edition can create the coordination file <code>%LOCALAPPDATA%\PLATINEXOS\updates\check.lock</code>, and new versions are installed manually. To remove the program, close it and delete the extracted folder. To delete local data as well, delete the Portable data folder. To clear your acceptance record, separately delete the Portable <code>terms-acceptance.json</code> file. Remove the saved key through the app if you also want it deleted.</p>
+      <p>Removing local data does not delete data held by Valve or backup copies. A new sync may retrieve data Steam makes available. Deleted favorites, goals, and personal confirmations depend on local copies for recovery.</p>
+      <p>If you already uninstalled the app, open <strong>Credential Manager → Windows Credentials → Generic Credentials</strong> and remove only the entry for the edition you want to clear. For the Store edition, the entry is <code>Sandr0F/PLATINEXOS/MicrosoftStore/Sandr0F.PLATINEXOS_rnpsqn4qa7b78/SteamWebApi/v1</code>. For the Portable edition, the entry is <code>Sandr0F/SteamAchievementTracker/SteamWebApi/v1</code>.</p>
+
+      <h2>Diagnostics, contact, and rights</h2>
+      <p>PLATINEXOS does not implement its own telemetry, advertising, or automatic reporting to the developer. Detailed Steam Web API diagnostics are optional, and session performance metrics may be shown in Sync Details. When you use <strong>Copy full report</strong>, text is copied to the clipboard only by your action; the technical summary omits your Steam Web API key, other credentials, authenticated URLs, SteamID64, and local paths, though it may include game titles, AppIDs, and timestamps. Review the report before deciding whether to share it.</p>
+      <p>To access or request information, correction, or deletion, or to exercise other applicable rights concerning data handled by PLATINEXOS, email <a href="mailto:platinexos@gmail.com">platinexos@gmail.com</a> (legally responsible party: Sandro Aparecido Lopes Ferreira). Include only what is necessary for the request. For data held by Steam, use Valve's controls and contact channels.</p>
+      <p>The <a href="https://github.com/Sandr0F/PLATINEXOS/issues" rel="noopener noreferrer">PLATINEXOS GitHub Issues page</a> is public and is intended for technical support and suggestions. Avoid sharing keys, passwords, local databases, personal information, or unreviewed reports.</p>
+    </article>
+    <footer>
+      <p><a href="../">Language selection</a> · PLATINEXOS · Sandr0F</p>
+    </footer>
+  </main>
+</body>
+</html>
